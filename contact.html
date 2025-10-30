@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | The Quinta Marciala Hotel, Valladolid</title>
+    <link rel="icon" type="image/x-icon" href="img/logo.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Imperial+Script&display=swap" rel="stylesheet">
+    
+    <!-- Fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header (Reused) -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="nav-logo">
+                <img src="img/logo.png" alt="The Quinta Marciala Hotel Logo" class="logo-img">
+                <span class="logo-text">Quinta Marciala Hotel Boutique</span>
+            </a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="rooms.html" class="nav-link">Rooms</a></li> <!-- & Suites -->
+                <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="tourism.html" class="nav-link">Tourism</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" aria-haspopup="true" aria-expanded="false">DARK</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="light/contact.html" class="dropdown-item">LIGHT</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <button class="nav-link cta-button" data-modal-target="#booking-modal">Book Now</button>
+                </li>            
+            </ul>
+
+            <button class="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Hero -->
+        <section class="page-hero" style="background-image: url('img/piso.jpg'); background-position: 50% 75%;">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Contact Us</h1>
+                <p>We look forward to welcoming you to The Quinta Marciala.</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p>For reservations, inquiries, or special requests, please contact us. Our concierge team is available 24/7 to assist you.</p>
+                    <p><strong>Address:</strong><br>123 Aldama Street, Centro<br>Valladolid, 37700</p>
+                    <p><strong>Email:</strong><br>contact@QuintaMarciala.com</p>
+                    <p><strong>Phone:</strong><br>+52 (415) 123 4567</p>
+                </div>
+                <div class="contact-form" id="book">
+                    <h2>Send Us a Message</h2>
+                    <form>
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <textarea name="message" placeholder="Your Message" rows="6" required></textarea>
+                        <button type="submit" class="cta-button">Send Message</button>
+                    </form>
+                </div>
+            </div>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3736.219842817885!2d-100.7456766850749!3d20.91350648600874!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842b5108f8766119%3A0x4c24de1b8883581!2sCentro%2C%20San%20Miguel%20de%20Allende%2C%20Gto.%2C%20Mexico!5e0!3m2!1sen!2sus!4v1671131111111" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (Reused) -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h4>The Quinta Marciala Hotel</h4>
+                <p>The finest luxury boutique hotel in Valladolid.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rooms.html">Rooms</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="tourism.html">Tourism</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Contact & Social</h4>
+                <p>123 Street, Centro<br>Valladolid, 37700</p>
+                <p>Email: contact@hotel.com</p>
+                <p>Phone: +52123456789</p>
+                <div class="social-media-links">
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook fa-fw"></i>
+                    </a>
+                    <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="X">
+                        <i class="fa-brands fa-x-twitter fa-fw"></i>
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram fa-fw"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>2025 Quinta Marciala - Hotel Boutique</p>
+        </div>
+    </footer>
+
+    <!-- ==========================================================================
+    MODAL COMPONENT
+    ========================================================================== -->
+    <div class="modal-overlay" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-1">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h2 class="modal-title" id="modal-title-1">Booking Options</h2>
+                <button class="modal-close-btn" aria-label="Close modal">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="modal-content">
+                <p>Please select your preferred booking platform:</p>
+                <ul class="booking-options-list">
+                    <li><a href="https://www.booking.com/" target="_blank" rel="noopener noreferrer" class="secondary-button">Booking.com</a></li>
+                    <li><a href="https://www.kayak.com/" target="_blank" rel="noopener noreferrer" class="secondary-button">Kayak</a></li>
+                    <li><a href="https://www.airbnb.com/" target="_blank" rel="noopener noreferrer" class="secondary-button">Airbnb</a></li>
+                    <li><a href="contact.html#book" class="secondary-button">Book Directly</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/menu.js" defer></script>
+    <script src="js/observers.js" defer></script>
+    <script src="js/modal.js" defer></script>
+    <script src="js/dropdown.js" defer></script>
+</body>
+</html>

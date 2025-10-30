@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | The Quinta Marciala Hotel, Valladolid</title>
+    <link rel="icon" type="image/x-icon" href="../img/logo.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Imperial+Script&display=swap" rel="stylesheet">
+
+    <!-- Fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="../css/style-light.css">
+</head>
+<body>
+
+    <!-- Header (Reused with Accessibility Improvements) -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="nav-logo">
+                <img src="../img/logo.png" alt="The Quinta Marciala Hotel Logo" class="logo-img">
+                <span class="logo-text">Quinta Marciala Hotel Boutique</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="rooms.html" class="nav-link">Rooms</a></li> <!-- & Suites -->
+                <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="tourism.html" class="nav-link">Tourism</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" aria-haspopup="true" aria-expanded="false">LIGHT</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="../gallery.html" class="dropdown-item">DARK</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link cta-button" data-modal-target="#booking-modal">Book Now</button>
+                </li>            
+            </ul>
+            <button class="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- ==========================================================================
+       MAIN GALLERY CONTENT
+       ========================================================================== -->
+    <main>
+        <!-- Page Hero -->
+        <section class="page-hero" style="background-image: url('../img/gallery/gallery-8.jpg'); background-position: 50% 75%;">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Our Gallery</h1>
+                <p>A Visual Journey Through The Quinta Marciala</p>
+            </div>
+        </section>
+
+        <!-- Gallery Grid Section -->
+        <section class="gallery-page-section">
+            <div class="gallery-grid">
+                <!-- Replace with your actual high-resolution images -->
+                <div class="gallery-item">
+                    <a href="../img/gallery/gallery-9.jpg" data-lightbox="gallery">
+                        <img src="../img/gallery/gallery-9.jpg" alt="Hotel exterior view" loading="lazy">
+                    </a>
+                </div>
+                <div class="gallery-item">
+                    <a href="../img/gallery/gallery-8.jpg" data-lightbox="gallery">
+                        <img src="../img/gallery/gallery-8.jpg" alt="Lobby of the hotel" loading="lazy">
+                    </a>
+                </div>
+                <div class="gallery-item">
+                     <a href="../img/gallery/gallery-10.jpg" data-lightbox="gallery">
+                        <img src="../img/gallery/gallery-10.jpg" alt="Luxury hotel swimming pool" loading="lazy">
+                    </a>
+                </div>
+                <div class="gallery-item">
+                    <a href="../img/gallery/gallery-11.jpg" data-lightbox="gallery">
+                        <img src="../img/gallery/gallery-11.jpg" alt="Hotel breakfast" loading="lazy">
+                    </a>
+                </div>
+                <div class="gallery-item">
+                    <a href="../img/gallery/gallery-12.jpg" data-lightbox="gallery">
+                        <img src="../img/gallery/gallery-12.jpg" alt="Hotel bar area" loading="lazy">
+                    </a>
+                </div>
+                <div class="gallery-item">
+                    <a href="../img/gallery/gallery-16.jpg" data-lightbox="gallery">
+                        <img src="../img/gallery/gallery-16.jpg" alt="View from a hotel room" loading="lazy">
+                    </a>
+                </div>
+                <div class="gallery-item">
+                    <a href="../img/gallery/gallery-13.jpg" data-lightbox="gallery">
+                        <img src="../img/gallery/gallery-13.jpg" alt="View from a hotel room" loading="lazy">
+                    </a>
+                </div>
+                <div class="gallery-item">
+                    <a href="../img/gallery/gallery-14.jpg" data-lightbox="gallery">
+                        <img src="../img/gallery/gallery-14.jpg" alt="View from a hotel room" loading="lazy">
+                    </a>
+                </div>
+                <div class="gallery-item">
+                    <a href="../img/gallery/gallery-15.jpg" data-lightbox="gallery">
+                        <img src="../img/gallery/gallery-15.jpg" alt="View from a hotel room" loading="lazy">
+                    </a>
+                </div>
+                 <!-- Add more images as needed -->
+            </div>
+        </section>
+    </main>
+    <!-- End of Main Section Replacement -->
+
+    <!-- Footer (Reused) -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h4>The Quinta Marciala Hotel</h4>
+                <p>The finest luxury boutique hotel in Valladolid.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rooms.html">Rooms</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="tourism.html">Tourism</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Contact & Social</h4>
+                <p>123 Street, Centro<br>Valladolid, 37700</p>
+                <p>Email: contact@hotel.com</p>
+                <p>Phone: +52123456789</p>
+                <div class="social-media-links">
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook fa-fw"></i>
+                    </a>
+                    <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="X">
+                        <i class="fa-brands fa-x-twitter fa-fw"></i>
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram fa-fw"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>2025 Quinta Marciala - Hotel Boutique.</p>
+        </div>
+    </footer>
+
+    <!-- Booking Modal (Reused) -->
+    <div class="modal-overlay" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-1">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h2 class="modal-title" id="modal-title-1">Booking Options</h2>
+                <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+            </div>
+            <div class="modal-content">
+                <p>Please select your preferred booking platform:</p>
+                <ul class="booking-options-list">
+                    <li><a href="https://www.booking.com/" target="_blank" rel="noopener noreferrer" class="secondary-button">Booking.com</a></li>
+                    <li><a href="https://www.kayak.com/" target="_blank" rel="noopener noreferrer" class="secondary-button">Kayak</a></li>
+                    <li><a href="https://www.airbnb.com/" target="_blank" rel="noopener noreferrer" class="secondary-button">Airbnb</a></li>
+                    <li><a href="contact.html#book" class="secondary-button">Book Directly</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Scripts -->
+    <script src="../js/menu.js" defer></script>
+    <script src="../js/observers.js" defer></script>
+    <script src="../js/modal.js" defer></script>
+    <script src="../js/dropdown.js" defer></script>
+    <script src="../js/lightbox.js" defer></script>
+
+</body>
+</html>

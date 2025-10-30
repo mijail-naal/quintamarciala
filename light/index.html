@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Quinta Marciala: Boutique Hotel in Valladolid</title>
+    <link rel="icon" type="image/x-icon" href="../img/logo.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Imperial+Script&display=swap" rel="stylesheet">
+
+    <!-- Fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="../css/style-light.css">
+
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="nav-logo">
+                <img src="../img/logo.png" alt="The Quinta Marciala Hotel Logo" class="logo-img">
+                <span class="logo-text">Quinta Marciala Hotel Boutique</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="rooms.html" class="nav-link">Rooms</a></li> <!-- & Suites -->
+                <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li class="nav-item"><a href="tourism.html" class="nav-link">Tourism</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" aria-haspopup="true" aria-expanded="false">LIGHT</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="../index.html" class="dropdown-item">DARK</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <button class="nav-link cta-button" data-modal-target="#booking-modal">Book Now</button>
+                </li>            
+            </ul>
+            <button class="hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-video-bg">
+                <!-- This image is set via CSS background-image property -->
+                Your browser does not support the video tag.
+                <div class="video-overlay"></div>
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="imperial-script-regular">Quinta Marciala</h1>
+                <h3 class="imperial-script-small">Hotel - Boutique</h3>
+            </div>
+            <a href="#about" class="scroll-down-arrow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill-rule="evenodd" clip-rule="evenodd"><path d="M12 21l-12-11h5v-10h14v10h5l-12 11z"/></svg>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="about-container">
+                <div class="about-image">
+                    <!-- This image is set via CSS background-image property -->
+                </div>
+                <div class="about-text">
+                    <h2>Welcome to The Quinta Marciala Hotel in Valladolid</h2>
+                    <p>Nestled in the heart of the city, The Quinta Marciala is a unique experience crafted for the discerning traveler. We blend timeless elegance with authentic local culture, creating the perfect sanctuary for your Valladolid accommodation.</p>
+                    <button class="secondary-button" data-modal-target="#about-us-modal">Discover Our Story</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+        VIDEO SECTION
+        ========================================================================== -->
+        <section id="video" class="video-section">
+            <div class="video-container">
+                <div class="video-wrapper">
+                    <iframe src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D6528837013804618&width=500&show_text=false&height=310&appId" 
+                        width="100%" 
+                        height="100%" 
+                        style="min-height:500px" 
+                        scrolling="no" 
+                        frameborder="0" 
+                        allowfullscreen="true" 
+                        allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" 
+                        allowFullScreen="true">
+                    </iframe>
+                </div>
+                <div class="qr-code-wrapper">
+                    <h3>Follow us on Facebook</h3>
+                    <p><span class="logo-text">Hotel Boutique Quinta Marciala</span></p>
+                    <!-- Replace with your actual QR code image -->
+                     <div class="qr-logo">
+                        <img src="../img/logo.png" alt="The Quinta Marciala Hotel Logo" class="logo-img">
+                    </div>
+                    <div class="qr-img">
+                        <img src="../img/qr-face.jpg" alt="QR Code for virtual tour" style="width: 150px; height: 150px;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rooms & Suites Preview Section -->
+        <section id="rooms" class="rooms-section">
+            <div class="section-title">
+                <h2>Our Luxurious Rooms & Suites</h2>
+            </div>
+            <div class="rooms-grid">
+                <div class="room-card">
+                    <picture>
+                        <source
+                            media="(min-width: 1024px)"
+                            srcset="../img/rooms/sencillam3.jpg"
+                        >
+                        <source
+                            media="(min-width: 768px)"
+                            srcset="../img/rooms/sencillam2.jpg"
+                        >
+                        <!-- Fallback and mobile image -->
+                        <img
+                            src="../img/rooms/sencillam1.jpg"
+                            alt="Plush Deluxe King bed in a luxury hotel room in Valladolid."
+                            loading="lazy"
+                            class="lazy"
+                        >
+                    </picture>
+
+                    <h3>Deluxe Simple</h3>
+                    <p>Comfort and style for the discerning traveler.</p>
+                </div>
+                <div class="room-card">
+                    <picture>
+                        <source
+                            media="(min-width: 1024px)"
+                            srcset="../img/rooms/doblem5.jpg"
+                        >
+                        <source
+                            media="(min-width: 768px)"
+                            srcset="../img/rooms/doblem2.jpg"
+                        >
+                        <!-- Fallback and mobile image -->
+                        <img
+                            src="../img/rooms/doblem.jpg"
+                            alt="Spacious Executive Suite at The Quinta Marciala, a boutique hotel."
+                            loading="lazy"
+                            class="lazy"
+                        >
+                    </picture>
+                    <h3>Deluxe Doble</h3>
+                    <p>An elevated experience with expanded space.</p>
+                </div>
+                <div class="room-card">
+                    <picture>
+                        <source
+                            media="(min-width: 1024px)"
+                            srcset="../img/rooms/suite3.jpg"
+                        >
+                        <source
+                            media="(min-width: 768px)"
+                            srcset="../img/rooms/suite2.jpg"
+                        >
+                        <!-- Fallback and mobile image -->
+                        <img
+                            src="../img/rooms/suite.jpg"
+                            alt="Grand Penthouse suite with stunning views at a luxury Valladolid hotel."
+                            loading="lazy"
+                            class="lazy"
+                        >
+                    </picture>
+                    <h3>Suite</h3>
+                    <p>Unrivaled luxury with panoramic views.</p>
+                </div>
+            </div>
+            <div class="section-cta">
+                <a href="#all-rooms" class="secondary-button">View All Rooms</a>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+        GALLERY PREVIEW SECTION
+        ========================================================================== -->
+        <section id="gallery-preview" class="gallery-preview-section">
+            <div class="section-title">
+                <h2>A Glimpse of The Quinta Marciala</h2>
+            </div>
+            <div class="gallery-preview-grid">
+                <a href="gallery.html"><img src="../img/gallery/gallery-9.jpg" alt="Hotel exterior view" loading="lazy"></a>
+                <a href="gallery.html"><img src="../img/gallery/gallery-8.jpg" alt="Lobby of the hotel" loading="lazy"></a>
+                <a href="gallery.html"><img src="../img/gallery/gallery-10.jpg" alt="Luxury hotel swimming pool" loading="lazy"></a>
+                <a href="gallery.html"><img src="../img/gallery/gallery-11.jpg" alt="Hotel breakfast" loading="lazy"></a>
+                <a href="gallery.html"><img src="../img/gallery/gallery-12.jpg" alt="Hotel bar area" loading="lazy"></a>
+                <a href="gallery.html"><img src="../img/gallery/gallery-16.jpg" alt="View from a hotel room" loading="lazy"></a>
+            </div>
+            <div class="section-cta">
+                <a href="gallery.html" class="secondary-button">View Full Gallery</a>
+            </div>
+        </section>
+
+        <!-- Amenities & Experiences Section -->
+        <section id="amenities" class="amenities-section section-contrast">
+            <div class="section-title">
+                <h2>Amenities & Experiences</h2>
+            </div>
+            <div class="amenities-grid ">
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <i class="fa-solid fa-parking"></i>
+                    </div>
+                    <h3>Free Paking</h3>
+                    <p>We offer free private parking, but be sure to reserve your spot ahead of time.</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <i class="fa-solid fa-wifi"></i>
+                    </div>
+                    <h3>Wi-Fi</h3>
+                    <p>Free Wi-Fi is available throughout the hotel.</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <i class="fa-solid fa-person-swimming"></i>
+                    </div>
+                    <h3>Pool</h3>
+                    <p>Relax and unwind in our serene and stylish pool area.</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <i class="fa-solid fa-taxi"></i>
+                    </div>
+                    <h3>Airport Transport</h3>
+                    <p>We can arrange airport transfers for an additional fee.</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <i class="fa-solid fa-bicycle"></i>
+                    </div>
+                    <h3>Bike Rental</h3>
+                    <p>Bicycles are available for rent.</p>
+                </div>
+                <div class="amenity-item">
+                    <div class="amenity-icon">
+                        <i class="fa-solid fa-bell-concierge"></i>
+                    </div>
+                    <h3>Concierge</h3>
+                    <p>Personalized service to meet your every need.</p>
+                </div>
+            </div>
+            <div class="section-cta">
+                <button class="secondary-button" data-modal-target="#policies-modal">Services and Policies</button>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+        REVIEWS SECTION
+        ========================================================================== -->
+        <section id="reviews" class="reviews-section">
+            <div class="section-title">
+                <h2>What Our Guests Say</h2>
+            </div>
+            <div class="review-slider-container">
+                <div class="review-slider">
+                    <div class="review-slide">
+                        <p>"An absolutely unforgettable experience. The attention to detail and the warmth of the staff were second to none. A true gem in Valladolid."</p>
+                        <span class="review-author">- Alexandra T.</span>
+                    </div>
+                    <div class="review-slide">
+                        <p>"The Quinta Marciala is a sanctuary of peace and luxury. From the stunning decor to the tranquil spa, every moment was perfect. We will be back!"</p>
+                        <span class="review-author">- David & Sarah L.</span>
+                    </div>
+                    <div class="review-slide">
+                        <p>"Pure magic. Waking up to the views from the Grand Penthouse was a dream. The concierge service made our entire trip seamless and special."</p>
+                        <span class="review-author">- Michael R.</span>
+                    </div>
+                </div>
+                <button class="slider-btn prev-btn" aria-label="Previous review">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button class="slider-btn next-btn" aria-label="Next review">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <section class="map-section">
+            <div class="section-title">
+                <h2>Where can you find us?</h2>
+            </div>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3736.219842817885!2d-100.7456766850749!3d20.91350648600874!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842b5108f8766119%3A0x4c24de1b8883581!2sCentro%2C%20San%20Miguel%20de%20Allende%2C%20Gto.%2C%20Mexico!5e0!3m2!1sen!2sus!4v1671131111111" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+        AWARDS SECTION
+        ========================================================================== -->
+        <section id="awards" class="awards-section">
+            <div class="section-title section-contrast">
+                <h2>Recognition & Awards</h2>
+            </div>
+            <div class="awards-grid">
+                <a href='https://www.kayak.com.mx/Valladolid-Hoteles-Hotel-Quinta-Marciala.2531926.ksp' target='_blank'><img height="100px" src='https://content.r9cdn.net/seo-res/badges/v4/DARK_MEDIUM_TRAVEL_AWARDS.png'/></a>
+                <div id="hc-ratingRatingHotel"> 
+                    <div id="hc-ratingRatingHotel__inner"> 
+                    <img id="hc-ratingRatingHotel__ribbon" src="https://media.datahc.com/ratinghotel/stellar2/ribbon.png"/> 
+                    <span id="hc-ratingRatingHotel__year">2019</span>
+                    <span id="hc-ratingRatingHotel__award">RECOGNITION OF EXCELLENCE</span> 
+                    <div id="hc-ratingRatingHotel__hotelink">
+                        <a id="hc-ratingRatingHotel__hotelname" target="_blank" href="javascript:void(0)">Quinta Marciala Hotel-Boutique</a> 
+                    </div>
+                    <a id="hc-ratingRatingHotel__hclink" target="_blank" href="https://www.detectahotel.com/">DetectaHotel</a> 
+                    </div>
+                    <div id="hc-ratingRatingHotel__rating"> 
+                    <span id="hc-ratingRatingHotel__number">9.1999999999999993</span>
+                    <span id="hc-ratingRatingHotel__pipe"></span>
+                    <span id="hc-ratingRatingHotel__ratedby">Valued by customers</span> 
+                    </div>
+                    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/webfont/1/webfont.js">
+                    </script> <script>(function(){var rand = Math.floor((Math.random() * 99999999) + 1); function loadjscssfile(a,b){if("js"==b){var
+                    c=document.createElement("script");c.setAttribute("type","text/javascript"),c.setAttribute("src",a)}else if("css"==b){var
+                    c=document.createElement("link");c.setAttribute("rel","stylesheet"),c.setAttribute("type","text/css"),c.setAttribute("href",a)}"undefined"!=typeof
+                    c&&document.getElementsByTagName("head")[0].appendChild(c)}
+                    loadjscssfile('https://media.datahc.com/ratinghotel/stellar2/spa/styles.css?v' + rand, 'css');
+                    loadjscssfile('https://media.datahc.com/ratinghotel/stellar2/spa/script.js?v' + rand, 'js'); })();</script>
+                </div>
+                <img src="../img/tripblack1.jpg"  width="100" alt="..." class="img-thumbnail"> 
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h4>The Quinta Marciala Hotel</h4>
+                <p>The finest luxury boutique hotel in Valladolid.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rooms.html">Rooms</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="tourism.html">Tourism</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Contact & Social</h4>
+                <p>123 Street, Centro<br>Valladolid, 37700</p>
+                <p>Email: contact@hotel.com</p>
+                <p>Phone: +52123456789</p>
+                <div class="social-media-links">
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook fa-fw"></i>
+                    </a>
+                    <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="X">
+                        <i class="fa-brands fa-x-twitter fa-fw"></i>
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram fa-fw"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>2025 Quinta Marciala - Hotel Boutique.</p>
+        </div>
+    </footer>
+
+    <!-- ==========================================================================
+    MODAL COMPONENT
+    ========================================================================== -->
+    <div class="modal-overlay" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-1">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h2 class="modal-title" id="modal-title-1">Booking Options</h2>
+                <button class="modal-close-btn" aria-label="Close modal">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="modal-content">
+                <p>You can book by calling directly or using one of the following booking engines. <span>Call or WhatsApp Us: +52 55 1234 5678</span></p>
+                
+                <p>Please select your preferred booking platform:</p>
+                <ul class="booking-options-list">
+                    <li>
+                        <a href="https://wa.me/529851090354?text=Hotel%20Hacienda%20Otoch" target="_blank" rel="noopener noreferrer" class="secondary-button">
+                            <i class="fa-brands fa-whatsapp fa-fw"></i>
+                            <span>Book Directly</span>
+                        </a>
+                    </li>
+                    <li><a href="https://www.booking.com/" target="_blank" rel="noopener noreferrer" class="secondary-button">Booking.com</a></li>
+                    <li><a href="https://www.kayak.com/" target="_blank" rel="noopener noreferrer" class="secondary-button">Kayak</a></li>
+                    <li><a href="https://hoteles.com/" target="_blank" rel="noopener noreferrer" class="secondary-button">Hoteles.com</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+   ABOUT US MODAL
+   ========================================================================== -->
+    <div class="modal-overlay" id="about-us-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-2">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h2 class="modal-title" id="modal-title-2">Our Story</h2>
+                <button class="modal-close-btn" aria-label="Close modal">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="modal-content">
+                <p>Welcome to The Quinta Marciala, a sanctuary of bespoke luxury nestled in the vibrant, artistic heart of Valladolid. Our story began with a simple vision: to create an intimate escape that feels less like a hotel and more like the stunning private residence of a dear friend.</p>
+                <p>Every corner of The Quinta Marciala is a testament to the rich culture and craftsmanship of the region. We've collaborated with local artisans to blend timeless colonial elegance with contemporary comfort, ensuring every detail—from the hand-carved furniture to the curated local art—tells a story.</p>
+                <p>We believe true luxury lies in personalized experience. Our dedicated concierge team is committed to crafting your perfect stay, whether it's arranging a private art tour, a cooking class with a renowned local chef, or simply ensuring your favorite tequila is waiting for you upon arrival. At The Quinta Marciala, you are not just a guest; you are part of our story.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+    POLICIES MODAL
+    ========================================================================== -->
+    <div class="modal-overlay" id="policies-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-policies">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h2 class="modal-title" id="modal-title-policies">Hotel Policies</h2>
+                <button class="modal-close-btn" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="modal-content">
+                <ul class="policies-list">
+                    <li><strong>Check-in / Check-out:</strong> Check-in is from 3:00 PM. Check-out is until 12:00 PM. Late check-out may be available upon request for an additional fee.</li>
+                    <li><strong>Cancellation:</strong> Cancellations must be made at least 72 hours prior to arrival to avoid a charge of one night's room and tax. Special event periods may have different policies.</li>
+                    <li><strong>Pets:</strong> We are a pet-friendly hotel. A non-refundable fee of $100 per stay applies. Please inform us at the time of booking if you are bringing a pet.</li>
+                    <li><strong>Smoking:</strong> The Quinta Marciala Hotel is a 100% non-smoking property. A significant cleaning fee will be charged for any violations.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Link to our JavaScript file -->
+    <script src="../js/menu.js" defer></script>
+    <script src="../js/observers.js" defer></script>
+    <script src="../js/modal.js" defer></script>
+    <script src="../js/dropdown.js" defer></script>
+    <script src="../js/slider.js" defer></script>
+    <script src="../js/lightbox.js" defer></script>
+</body>
+</html>
